@@ -1,6 +1,8 @@
 {
+    "allow_unlinked_campaigns": false,
     "connection_quality": 1,
     "dark_mode": true,
+    "discord_webhook_url": "",
     "drop_name_blacklist": [],
     "games_to_watch": [
         "Brawlhalla",
@@ -10,24 +12,37 @@
         "Warframe",
         "Pok\u00e9mon Champions",
         "Grand Theft Auto V",
+        "Grand Theft Auto VI",
+        "Minecraft",
         "Rust",
         "World of Tanks: HEAT",
         "World of Warships",
         "Wolvesville",
+        "Battlefield 6",
+        "The Witcher 3: Wild Hunt",
+        "The Witcher 3: Wild Hunt Remastered",
+        "The Elder Scrolls Online",
         "ROBLOX",
+        "Cyberpunk 2077",
+        "Special Events",
+        "Fortnite",
+        "Rainbow Six Siege",
+        "Tom Clancy's The Division 2",
         "Rocket League",
-        "Special Events"
+        "Genshin Impact",
+        "Call of Duty: Warzone",
+        "ELDEN RING"
     ],
     "inventory_filters": {
         "game_name_search": [],
+        "link_status": "all",
         "show_active": true,
         "show_benefit_badge": true,
         "show_benefit_emote": true,
         "show_benefit_item": true,
         "show_benefit_other": true,
         "show_expired": false,
-        "show_finished": false,
-        "show_only_not_linked": false,
+        "show_finished": true,
         "show_upcoming": true
     },
     "inventory_list_view": true,
@@ -39,7 +54,14 @@
         "EMOTE": true,
         "UNKNOWN": true
     },
+    "mining_hours": {
+        "end": "22:00",
+        "mode": "always",
+        "start": "08:00"
+    },
+    "priority_list_only": false,
     "proxy": "",
+    "reward_priority": [],
     "telegram_bot_token": "",
     "telegram_chat_id": ""
 }
